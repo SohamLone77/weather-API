@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <h1>Weather Dashboard</h1>
+        <p class="subtitle">Check the current weather and forecast for any city.</p>
+
+        <div class="controls">
+            <input id="city" type="text" placeholder="Enter city name">
+            <input id="apiKey" type="password" placeholder="OpenWeatherMap API key">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="status" class="status">Enter your API key and a city to get started.</p>
+
+        <section id="currentWeather" class="weather-card"></section>
+        <section id="forecast" class="forecast-grid"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
